@@ -1,0 +1,23 @@
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+httpx==0.27.2
+pydantic==2.9.2
+python-dotenv==1.0.1
+
+# Accounts + persistent chat history
+sqlalchemy==2.0.35
+passlib==1.7.4
+pyjwt==2.9.0
+email-validator==2.2.0
+
+# File uploads (multipart form parsing)
+python-multipart==0.0.9
+
+# Document / image understanding (Gemma 3 upgrade)
+pymupdf==1.24.11        # PDF text + page rasterization for OCR/vision
+pytesseract==0.3.13     # OCR (requires the `tesseract-ocr` system package too)
+Pillow==10.4.0          # image loading/normalization
+python-docx==1.1.2      # .docx text extraction
+openpyxl==3.1.5         # .xlsx reading
+python-pptx==1.0.2      # .pptx text extraction
+numpy==1.26.4           # cosine similarity for retrieval
